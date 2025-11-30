@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main()
+{
+    int qtde_repetir;
+    qtde_repetir=1;
+    
+    while(qtde_repetir<=10)
+    {
+        printf("Boa noite Bruno \n");
+        qtde_repetir=qtde_repetir + 1;
+    }
+return 0;
+}
